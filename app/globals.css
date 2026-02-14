@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* shadcn/ui 테마 변수 (OKLCH 색상) */
+:root {
+  --background: oklch(100% 0 0);
+  --foreground: oklch(8.82% 0.004 285.82);
+  --card: oklch(100% 0 0);
+  --card-foreground: oklch(8.82% 0.004 285.82);
+  --popover: oklch(100% 0 0);
+  --popover-foreground: oklch(8.82% 0.004 285.82);
+  --primary: oklch(8.82% 0.004 285.82);
+  --primary-foreground: oklch(98.04% 0 0);
+  --secondary: oklch(96.08% 0 0);
+  --secondary-foreground: oklch(8.82% 0.004 285.82);
+  --muted: oklch(96.08% 0 0);
+  --muted-foreground: oklch(46.27% 0.006 285.88);
+  --accent: oklch(96.08% 0 0);
+  --accent-foreground: oklch(8.82% 0.004 285.82);
+  --destructive: oklch(54.12% 0.227 29.23);
+  --destructive-foreground: oklch(98.04% 0 0);
+  --border: oklch(89.84% 0 0);
+  --input: oklch(89.84% 0 0);
+  --ring: oklch(8.82% 0.004 285.82);
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: oklch(8.82% 0.004 285.82);
+  --foreground: oklch(98.04% 0 0);
+  --card: oklch(8.82% 0.004 285.82);
+  --card-foreground: oklch(98.04% 0 0);
+  --popover: oklch(8.82% 0.004 285.82);
+  --popover-foreground: oklch(98.04% 0 0);
+  --primary: oklch(98.04% 0 0);
+  --primary-foreground: oklch(8.82% 0.004 285.82);
+  --secondary: oklch(14.59% 0.006 285.75);
+  --secondary-foreground: oklch(98.04% 0 0);
+  --muted: oklch(14.59% 0.006 285.75);
+  --muted-foreground: oklch(64.91% 0.013 285.79);
+  --accent: oklch(14.59% 0.006 285.75);
+  --accent-foreground: oklch(98.04% 0 0);
+  --destructive: oklch(54.12% 0.227 29.23);
+  --destructive-foreground: oklch(98.04% 0 0);
+  --border: oklch(14.59% 0.006 285.75);
+  --input: oklch(14.59% 0.006 285.75);
+  --ring: oklch(83.33% 0.007 285.82);
+}
+
+/* Tailwind CSS v4 테마 매핑 */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+}
+
+/* 기본 스타일 */
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-geist-sans);
+}
