@@ -4,10 +4,10 @@ import { Home, Settings, Zap } from "lucide-react"
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen bg-background p-8">
-      <div className="mx-auto max-w-4xl space-y-8">
+    <main className="min-h-screen bg-background">
+      <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
         {/* 헤더 */}
-        <div className="text-center">
+        <div className="mb-12 text-center">
           <h1 className="text-4xl font-bold tracking-tight">
             Next.js Starter Kit
           </h1>
@@ -17,7 +17,7 @@ export default function HomePage() {
         </div>
 
         {/* 기능 카드 */}
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-3 mb-8">
           <Card>
             <CardHeader>
               <Home className="mb-2 h-8 w-8" />
@@ -50,7 +50,7 @@ export default function HomePage() {
         </div>
 
         {/* 액션 버튼 */}
-        <div className="flex items-center justify-center gap-4">
+        <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
           <Button>시작하기</Button>
           <Button variant="outline">문서 보기</Button>
           <Button variant="ghost">GitHub</Button>
